@@ -1,0 +1,37 @@
+- Linux is an operating system kernel that manages the hardware and software resources of a computer.
+- By Linus Torvalds in 1991
+ Linux vs Windows
+Feature    	  Windows	                Linux
+Source code 	Proprietary	            Generally open-source
+Cost	        Usually licensed	      Many distributions are free
+Customisation	More limited	          Highly customisable
+Terminal	    PowerShell/CMD	        Powerful Linux shell
+Security	    Strong security tools  	Strong security tools
+Usage	        Desktop computing	      Servers, desktops, cloud, etc.
+- Used in
+        1. Servers and websites
+        2. Cybersecurity
+        3. Cloud computing
+        4. Mobile Technology
+        5. Software Development
+
+Linux Distributions(complete operating system built around the Linux kernel, together with software, tools and other components.)
+Here are some examples:
+- Ubuntu
+Beginner-friendly and widely used for development and everyday computing.
+- Kali Linux
+Designed mainly for cybersecurity and penetration testing.
+- Debian
+Known for stability and widely used in server environments.
+- Fedora
+Popular among developers and technology enthusiasts.
+
+Linux Vocabulary
+Kernel	-Core component managing system resources
+Distribution	-Complete OS built around Linux
+Terminal	-Text-based interface for entering commands
+Shell	-Program that interprets commands
+Open-source	-Software whose source code is available under its licence
+Command	-Instruction given to a computer
+Repository	A collection of software packages or project files, depending on context
+
